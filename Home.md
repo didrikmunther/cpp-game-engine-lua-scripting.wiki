@@ -14,3 +14,10 @@ CONTROLS:
 * l -> new entity
 
 * w,a,s,d -> move
+
+
+TARGET PROPERTIES:
+
+> COLLIDABLE  = 0x1,
+> FLYING      = 0x2,
+> HIDDEN      = 0x4
