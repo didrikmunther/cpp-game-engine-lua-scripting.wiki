@@ -1,4 +1,4 @@
-Welcome to the Third wiki!
+## Welcome to the Third wiki!
 
 CONTROLS:
 
